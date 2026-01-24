@@ -76,6 +76,8 @@ This pipeline is designed for scalable and automated processing of CSV data file
 
 ---
 
+## Credits
+- This project is based on a tutorial by [Shashank Mishra]([Link to the tutorial](https://www.youtube.com/watch?v=35Du026h-KY)).
 
 ---
 
