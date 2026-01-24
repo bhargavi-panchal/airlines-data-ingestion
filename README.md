@@ -10,6 +10,8 @@ This pipeline is designed for scalable and automated processing of CSV data file
 
 ## Architecture
 
+![Architecture-Diagram.png](https://github.com/bhargavi-panchal/airlines-data-ingestion/blob/main/Architecture-Diagram.png)
+
 ### Key Components:
 
 1. **S3 (Landing Zone)** – Source bucket where CSV files are uploaded.
